@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thank You | DePurified</title>
 
-  <!-- Google Tag Manager -->
   <script>
   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -15,7 +14,6 @@
   f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-P288DJ4T');
   </script>
-  <!-- End Google Tag Manager -->
 
   <style>
     * { box-sizing: border-box; }
@@ -27,9 +25,8 @@
       padding: 24px;
       font-family: Arial, sans-serif;
       color: white;
-      background:
-        radial-gradient(circle at top right, #7651a8, transparent 45%),
-        linear-gradient(135deg, #100d20, #24133d 60%, #11101d);
+      background: radial-gradient(circle at top right, #7651a8, transparent 45%),
+                  linear-gradient(135deg, #100d20, #24133d 60%, #11101d);
     }
     .card {
       width: 100%;
@@ -60,17 +57,28 @@
       font-weight: bold;
     }
     h1 { font-size: 32px; margin: 20px 0 14px; }
-    p {
-      color: #e2ddec;
-      line-height: 1.7;
-      font-size: 16px;
-    }
+    p { color: #e2ddec; line-height: 1.7; font-size: 16px; }
     .note {
       margin-top: 28px;
       padding: 16px;
       border-radius: 14px;
       background: rgba(255,255,255,.08);
       font-size: 14px;
+    }
+    .store-button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 28px;
+      border-radius: 12px;
+      background: #c6a7ff;
+      color: #21113b;
+      font-weight: bold;
+      text-decoration: none;
+      transition: .2s;
+    }
+    .store-button:hover {
+      background: white;
+      transform: translateY(-2px);
     }
     footer {
       margin-top: 32px;
@@ -81,12 +89,10 @@
 </head>
 <body>
 
-  <!-- Google Tag Manager (noscript) -->
   <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P288DJ4T"
     height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
-  <!-- End Google Tag Manager (noscript) -->
 
   <main class="card">
     <div class="check">✓</div>
@@ -96,11 +102,20 @@
       Your journey towards better money management starts here.
       Thank you for choosing DePurified.
     </p>
+
     <div class="note">
       Your product download instructions and access details
       should be available in your Selar confirmation email.
       Please check your inbox.
     </div>
+
+    <a class="store-button"
+       href="https://selar.com/m/purified2008"
+       target="_blank"
+       rel="noopener noreferrer">
+       Go Back to Store →
+    </a>
+
     <footer>© 2026 DePurified. All rights reserved.</footer>
   </main>
 
